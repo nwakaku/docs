@@ -13,6 +13,5 @@ neardev
 .idea
 .docz
 serve*
-.vscode
-.env.local
 website/.cache/
+config.bat
